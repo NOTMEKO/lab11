@@ -1,0 +1,12 @@
+void vstavpub(int* arr, int n);
+void vstavpovoz(int* arr, int n);
+void puzirekpoub(int* num, int size);
+void puzirekpovoz(int* num, int size);
+void parniobmenpoub(int* arr, int n);
+void parniobmenpovoz(int* arr, int n);
+void shellpoub(int* v, int n);
+void shellpovoz(int* v, int n);
+void kvapoub(int* v, int n);
+void kvapovoz(int* v, int n);
+void quickpovoz(int* v, int n);
+void quickpoub(int* v, int n);
